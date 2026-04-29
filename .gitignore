@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.conda/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Backup / Archives
+*.rar
+*.zip
+*.7z
+*.tar.gz
+
+# Data files (prevent future simulation results from being committed)
+# Note: Initial result CSVs are committed as sample data.
+# If you regenerate these files, avoid 'git add' on them.
+result-*.csv
+selected_unit_data.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project internal
+file_structure.txt
